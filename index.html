@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="North Peak Digital - Data-driven digital agency delivering high-converting web solutions and growth marketing." />
+  <title>North Peak Digital | Scalable Web Solutions & Growth</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">North Peak<span>.</span></a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#results">Results</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="btn btn-secondary">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1 class="hero-title">Engineering Digital Growth for High-Scale Brands</h1>
+      <p class="hero-subtitle">We design, build, and optimize high-performing web applications and e-commerce experiences that drive revenue.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Start Your Project</a>
+        <a href="#results" class="btn btn-outline">View Our Case Studies</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section (6 Services) -->
+  <section id="services" class="services section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Core Expertise</h2>
+        <p>End-to-end digital solutions tailored to elevate your enterprise.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="icon">🚀</div>
+          <h3>Custom Web Development</h3>
+          <p>High-speed, scalable web applications built with modern frontend and backend architectures.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">🛍️</div>
+          <h3>E-Commerce Optimization</h3>
+          <p>Custom Shopify and headless e-commerce builds designed for high conversion rates.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">🎨</div>
+          <h3>UI/UX Product Design</h3>
+          <p>User-first, conversion-focused digital designs engineered for maximum user engagement.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">⚡</div>
+          <h3>Performance Tuning</h3>
+          <p>Speed optimization and Core Web Vitals refinement to enhance UX and SEO metrics.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">📊</div>
+          <h3>Data Analytics & BI</h3>
+          <p>Actionable metrics, tracking dashboards, and data integration to direct business decisions.</p>
+        </div>
+        <div class="service-card">
+          <div class="icon">🔒</div>
+          <h3>API & System Integration</h3>
+          <p>Robust REST/GraphQL API connections between your website, CRM, and databases.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results / Testimonials Section -->
+  <section id="results" class="results section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2>Proven Impact</h2>
+        <p>Real performance metrics from our recent enterprise client builds.</p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3>240%</h3>
+          <p>Average ROI Increase</p>
+        </div>
+        <div class="stat-card">
+          <h3>&lt; 0.8s</h3>
+          <p>Average Load Speed</p>
+        </div>
+        <div class="stat-card">
+          <h3>$15M+</h3>
+          <p>Client Revenue Generated</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section (3 Tiers) -->
+  <section id="pricing" class="pricing section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2>Transparent Pricing</h2>
+        <p>Scalable packages tailored to your business stage.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card">
+          <h3>Starter</h3>
+          <div class="price">$1,499</div>
+          <ul>
+            <li>Single Page Application</li>
+            <li>Fully Responsive Design</li>
+            <li>Basic SEO Setup</li>
+            <li>Contact Form Integration</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Select Plan</a>
+        </div>
+        <div class="pricing-card featured">
+          <span class="badge">Most Popular</span>
+          <h3>Professional</h3>
+          <div class="price">$3,499</div>
+          <ul>
+            <li>Multi-page Custom Build</li>
+            <li>Advanced UI/UX Architecture</li>
+            <li>Performance & Speed Tuning</li>
+            <li>CMS / Database Integration</li>
+            <li>Dedicated QA Testing</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Select Plan</a>
+        </div>
+        <div class="pricing-card">
+          <h3>Enterprise</h3>
+          <div class="price">$6,999+</div>
+          <ul>
+            <li>Custom Full-Stack System</li>
+            <li>Headless Commerce & APIs</li>
+            <li>Priority 24/7 Support</li>
+            <li>Dedicated Growth Engineer</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline">Select Plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Section with Validation -->
+  <section id="contact" class="contact section-padding">
+    <div class="container">
+      <div class="section-header">
+        <h2>Start Your Transformation</h2>
+        <p>Send us a message and our team will get back to you within 24 hours.</p>
+      </div>
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required />
+          <span class="error-msg" id="nameError">Please enter your full name.</span>
+        </div>
+        <div class="form-group">
+          <label for="email">Work Email</label>
+          <input type="email" id="email" name="email" placeholder="john@company.com" required />
+          <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+        </div>
+        <div class="form-group">
+          <label for="message">Project Brief</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your project requirements..." required></textarea>
+          <span class="error-msg" id="messageError">Please share some details about your project.</span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        <div id="formSuccess" class="form-success">Message sent successfully! We will get back to you shortly.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer with REQUIRED Credit Line -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 North Peak Digital. All rights reserved.</p>
+      <p class="credit-line">
+        <a href="https://digitalheroesco.com" target="_blank" rel="noopener noreferrer">Built for Digital Heroes Training Task</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
