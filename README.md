@@ -45,9 +45,6 @@
 
 ---
 
-## 🤖 AI Usage & Transparency Statement
-
-> *AI tools (Gemini) were used to generate the initial baseline layout structure and CSS foundation. Following the generated output, I manually adjusted and refined media queries for seamless mobile responsiveness (360px & 768px breakpoints), authored the JavaScript form validation logic, configured custom agency section details, and conducted full Lighthouse performance and accessibility audits.*
 
 ---
 
